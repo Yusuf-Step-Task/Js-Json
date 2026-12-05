@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+</head>
+<body>
+    <h2>Register Form</h2>
+    <form id="myForm">
+        <label>Name:</label>
+        <input type="text" id="name">
+        <p id="nameError" style="color:red;"></p>
+        <label>Gmail:</label>
+        <input type="text" id="email">
+        <p id="emailError" style="color:red;"></p>
+        <label>Phone:</label>
+        <input type="text" id="phone">
+        <p id="phoneError" style="color:red;"></p>
+        <label>Password:</label>
+        <input type="password" id="password">
+        <p id="passwordError" style="color:red;"></p>
+        <button type="submit">Save</button>
+        <button type="button" id="deleteBtn">Delete</button>
+    </form>
+    <h3>Saved Information:</h3>
+    <div id="result"></div>
+    <script src="script.js"></script>
+
+</body>
+</html>
